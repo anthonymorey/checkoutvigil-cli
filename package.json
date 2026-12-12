@@ -1,0 +1,26 @@
+{
+  "name": "@checkoutvigil/cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & CI/CD helper for CheckoutVigil \u2014 hourly Shopify & e-commerce checkout, Add-to-Cart, and Meta/GA4 pixel monitoring.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://checkoutvigil.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anthonymorey/checkoutvigil-cli.git"
+  },
+  "bin": {
+    "checkoutvigil": "./index.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "shopify",
+    "ecommerce",
+    "checkout-monitoring",
+    "meta-pixel",
+    "synthetic-monitoring",
+    "qa-automation"
+  ]
+}
